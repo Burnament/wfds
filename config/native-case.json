@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "wfds",
+  "purpose": "native-smoke",
+  "scenario_id": "fds-6.11.2-ground-vegetation-convection",
+  "engine_commit": "8e4c2c4a479a37f42f6e1142ea6580f0eb64ac1b",
+  "hardware_id": "local-apple-arm64",
+  "cwd": "{output}",
+  "argv": [
+    "{engine_root}/runtime/bin/fds",
+    "{engine_root}/Verification/WUI/ground_vegetation_conv.fds"
+  ],
+  "environment": {
+    "OMP_NUM_THREADS": "1"
+  },
+  "expected_outputs": [
+    "ground_vegetation_conv_devc.csv"
+  ],
+  "parameter_inventory": {
+    "coverage": "declared-only; FDS defaults not exhaustively expanded",
+    "entries": [
+      {
+        "name": "time_end",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "inflow_velocity",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "inflow_temperature",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "radiation_flag",
+        "kind": "fixed",
+        "dimensions": 1
+      }
+    ]
+  },
+  "data_coverage": "declared-case-inputs; runtime file reads not traced",
+  "datasets": [
+    {
+      "dataset_id": "fds-upstream-ground-vegetation-convection",
+      "version": "FDS-6.11.2",
+      "role": "model-input",
+      "files": [
+        "Verification/WUI/ground_vegetation_conv.fds"
+      ]
+    }
+  ],
+  "device": "cpu",
+  "cache_state": "uncontrolled"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "wfds",
+  "status": "native-component-smoke-verified",
+  "source_repository": "firemodels/fds",
+  "engine_commit": "8e4c2c4a479a37f42f6e1142ea6580f0eb64ac1b",
+  "scope": "FDS 6.11.2 vegetation-convection component smoke; not a full legacy WFDS spread adapter",
+  "access": "public source/release or official platform setup",
+  "native_case": "config/native-case.json",
+  "benchmark_ready": false,
+  "parameter_inventory_complete": false,
+  "accepted_runs": 0
+}
