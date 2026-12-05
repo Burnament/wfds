@@ -17,7 +17,7 @@ Large-eddy simulation of buoyant flow is coupled to heat transfer, combustion an
 
 !!! info "Integration status · shared tools ready"
     This is the Burnament model integration repository, separate from upstream
-    WFDS. Native simulator execution is not implemented here. The example below
+    WFDS. A pinned native/component smoke has executed locally; see [native setup](native.md). Historical benchmark adaptation and validation remain pending. The example below
     uses synthetic polygons and does not measure WFDS skill.
 
 [Run the contract example](getting-started.md) · [Read the shared contract](contract.md)

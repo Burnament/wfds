@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "wfds",
+  "scenario_id": "fds-6.11.2-ground-vegetation-convection",
+  "purpose": "native-smoke",
+  "timestamp": "2026-12-05T16:33:38.568331+00:00",
+  "engine_commit": "8e4c2c4a479a37f42f6e1142ea6580f0eb64ac1b",
+  "engine_dirty": true,
+  "engine_patch_sha256": null,
+  "executable_sha256": "faf338e4e4b4841f673541523d6dc169be162fc19b66534a0e631113981ffdae",
+  "argv": [
+    "{engine_root}/runtime/bin/fds",
+    "{engine_root}/Verification/WUI/ground_vegetation_conv.fds"
+  ],
+  "environment": {
+    "OMP_NUM_THREADS": "1"
+  },
+  "status": "completed",
+  "exit_code": 0,
+  "timed_out": false,
+  "missing_outputs": [],
+  "accounting": {
+    "schema_version": "1.0.0",
+    "review_status": "pending",
+    "parameters": {
+      "coverage": "declared-only; FDS defaults not exhaustively expanded",
+      "active_scalar_count": null,
+      "calibrated_scalar_count": null,
+      "declared_scalar_count": 4,
+      "entries": [
+        {
+          "name": "time_end",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "inflow_velocity",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "inflow_temperature",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "radiation_flag",
+          "kind": "fixed",
+          "dimensions": 1
+        }
+      ]
+    },
+    "data": {
+      "coverage": "declared-case-inputs; runtime file reads not traced",
+      "logical_dataset_count": 1,
+      "staged_input_bytes": 3259,
+      "transferred_bytes": null,
+      "datasets": [
+        {
+          "dataset_id": "fds-upstream-ground-vegetation-convection",
+          "version": "FDS-6.11.2",
+          "role": "model-input",
+          "assets": [
+            {
+              "path": "Verification/WUI/ground_vegetation_conv.fds",
+              "sha256": "1724131281ea0d53ba72fdc01ceed09a524916a1b7b2e836391abaa5b2db5bed",
+              "size_bytes": 3259
+            }
+          ]
+        }
+      ],
+      "generated_configuration": []
+    },
+    "compute": {
+      "wall_seconds": 8.405943166930228,
+      "cpu_seconds": 4.9312879999999994,
+      "peak_process_rss_bytes": 38748160,
+      "scope": "native-local-process-tree",
+      "device": "cpu",
+      "cache_state": "uncontrolled",
+      "scope_limits": "No remote-node, GPU or aggregate-concurrent-memory accounting",
+      "hardware_id": "local-apple-arm64",
+      "architecture": "arm64",
+      "os": "Darwin",
+      "logical_cpus": 16,
+      "accelerator_seconds": null,
+      "compute_usd": null,
+      "preparation_cpu_seconds": null,
+      "training_cpu_seconds": null
+    }
+  },
+  "measurement_implementation_sha256": "ca9910a519a319b6b79596bb6eaf417ec2d10ad397f0f2fd5e466ad17a1bddec",
+  "case_sha256": "8df76d2a53f6e3623c6b7bfb3c3c1f1e31d421250e7cc4382862442e1ca9205c",
+  "scientific_accuracy_validated": false,
+  "eligible_for_benchmark": false
+}
